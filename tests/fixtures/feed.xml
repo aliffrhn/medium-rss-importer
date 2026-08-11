@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Example publication</title>
+    <item>
+      <title>A practical first article</title>
+      <link>https://example.medium.com/a-practical-first-article-a0c6686b134d?source=rss</link>
+      <guid>https://medium.com/p/a0c6686b134d</guid>
+      <pubDate>Sun, 01 Feb 2026 10:30:00 GMT</pubDate>
+      <category>Technology</category>
+      <category>Learning</category>
+      <content:encoded><![CDATA[
+        <h3>A practical first article</h3>
+        <p>This paragraph is long enough to become the article excerpt and explain what readers will learn.</p>
+        <figure><img src="https://cdn-images-1.medium.com/example.png" alt="A useful diagram" onclick="alert('no')"></figure>
+        <h3>The useful part</h3>
+        <p>Article body copy with <a href="https://example.com" onclick="alert('no')">a safe link</a>.</p>
+        <script>alert('not included')</script>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Second article</title>
+      <link>https://medium.com/@example/second-article-ada7a4942f84</link>
+      <guid>https://medium.com/p/ada7a4942f84</guid>
+      <pubDate>Mon, 19 Jan 2026 09:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[
+        <p>This second article contains a sufficiently descriptive opening paragraph for its excerpt.</p>
+        <iframe src="https://medium.com/media/example?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dabc"></iframe>
+        <p>More content follows after the embedded media.</p>
+      ]]></content:encoded>
+    </item>
+  </channel>
+</rss>
+
